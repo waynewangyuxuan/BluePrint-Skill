@@ -293,6 +293,16 @@ Rules:
 
 ---
 
+## Output Location
+
+**The created Blueprint MUST be written to the current working project's `.claude/skills/` directory** — i.e., `{project_root}/.claude/skills/{blueprint-name}/`. This ensures the Blueprint is installed as a project-level skill in the repo where the user invoked `/blueprint-creator`.
+
+Do NOT write to the BluePrint-Skill repo or to `~/.claude/skills/`. The output always goes to the caller's project.
+
+If `.claude/skills/` does not exist in the current project, create it.
+
+---
+
 ## After Scaffolding
 
 Once the Blueprint is created:
